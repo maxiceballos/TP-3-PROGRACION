@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+let equipo = prompt("Ingrese el nombre del equipo:");
+let prioridadInput = prompt("Ingrese el nivel de prioridad (1 = Baja, 2 = Media, 3 = Alta):");
+let prioridad = parseInt(prioridadInput); 
+
+let mensajePrioridad = "";
+let prioridadTexto = "";
+let prioridadValida = true;
+
+switch (prioridad) {
+    case 1:
+        prioridadTexto = "Baja";
+        mensajePrioridad = "La tarea puede programarse para los próximos días.";
+        break;
+    case 2:
+        prioridadTexto = "Media";
+        mensajePrioridad = "La tarea debe realizarse esta semana.";
+        break;
+    case 3:
+        prioridadTexto = "Alta";
+        mensajePrioridad = "La tarea requiere atención inmediata.";
+        break;
+    default:
+        prioridadValida = false;
+        alert("Error: El nivel de prioridad ingresado no es válido (Debe ser 1, 2 o 3).");
+        console.error("Prioridad inválida ingresada.");
+}
+if (prioridadValida) 
+    let diasTranscurridos = parseInt(prompt("Ingrese la cantidad de días transcurridos desde que se reportó el problema:"));
+    let estadoSeguimiento = "";
+
+    if (diasTranscurridos < 3) {
+        estadoSeguimiento = "Seguimiento normal.";
+    } else if (diasTranscurridos >= 3 && diasTranscurridos <= 7) {
+        estadoSeguimiento = "Realizar control del estado de la tarea.";
+    } else {
+        estadoSeguimiento = "Generar alerta por demora.";
+    }
+
+    
+    let resumen = `RESUMEN DE MANTENIMIENTO
+• Nombre del equipo: ${equipo}
+• Nivel de prioridad: ${prioridadTexto} (${prioridad})
+• Mensaje de prioridad: ${mensajePrioridad}
+• Días transcurridos: ${diasTranscurridos}
+• Estado de seguimiento: ${estadoSeguimiento}`;
+
+    
+    alert(resumen);
+    console.log(resumen);
+}
+    
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+dime un ejemplo practico donde se use el switch y if en un mismo código
+"código de la IA"
+
+como evito que se use texto cuando pida el num de stock
+Validación con isNaN() y < 0: La función isNaN(stock) verifica si lo que ingresó el usuario no es un número. Al combinarlo con stock < 0, bloqueamos cualquier intento de poner texto o números negativos antes de hacer los cálculos.
+como hago para saber si el stock eta entre 3 y 10?
+El rango intermedio (&&): Para evaluar si el stock está entre 3 y 10, usamos el operador lógico AND (&&). Esto asegura que ambas condiciones deban cumplirse simultáneamente.
+
+M¿par que sirve la comilla invertida?
+Template Literals (comillas invertidas ` `): Se utilizaron para armar el resumen de una forma limpia, permitiendo saltos de línea y la inserción directa de variables con ${variable}.

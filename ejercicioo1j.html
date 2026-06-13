@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       
+let componente = prompt("Ingrese el nombre del componente:");
+
+
+let entradaStock = prompt("Ingrese la cantidad actual en stock:");
+
+
+
+let stock = parseInt(entradaStock);
+
+
+if (isNaN(stock) || stock < 0) {
+    console.error("Error: El stock ingresado debe ser un número válido y no puede ser negativo.");
+    alert("Error: Por favor, ingrese un número válido y mayor o igual a cero.");
+} else {
+    
+    let estado;
+
+  
+    if (stock < 3) {
+        estado = "Pedido urgente";
+    } else if (stock >= 3 && stock <= 10) {
+        estado = "Stock bajo, considerar reponer";
+    } else {
+        estado = "Stock suficiente";
+    }
+    console.log(" RESUMEN DE INVENTARIO");
+    console.log(`Componente: ${componente}`);
+    console.log(`Cantidad actual: ${stock} unidades`);
+    console.log(`Estado del stock: ${estado}`);
+    console.log("=============================");
+    alert(
+        `Resumen de Inventario:\n\n` +
+        `• Componente: ${componente}\n` +
+        `• Cantidad actual: ${stock}\n` +
+        `• Estado: ${estado}`
+    );
+}
+    </script>
+</body>
+</html>
